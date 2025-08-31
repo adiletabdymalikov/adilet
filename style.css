@@ -1,0 +1,42 @@
+  body {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      min-height: 100vh;
+      color: #333;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      margin-top: 50px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .form-control, .btn {
+      border-radius: 8px;
+    }
+    table {
+      margin-top: 20px;
+    }
+    th {
+      background-color: #4530d0 !important;
+      color: white;
+    }
+    p{
+      color: #6a11cb;
+    }
+    .ss button {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+    }
+    .dd button {
+     background-color: rgb(35, 124, 201);
+      color: white;
+      border: none;
+    }
